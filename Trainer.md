@@ -10,7 +10,9 @@ train
 This method allows you to train any training set to a `Network`, the training set must be an `Array` containing object with an **input** and **output** properties, for example, this is how you train an XOR to a network using a trainer:
 
 ```
+var myNetwork = new Architect.Perceptron(2, 2, 1)
 var trainer = new Trainer(myNetwork)
+
 var trainingSet = [
   {
     input: [0,0],
@@ -28,9 +30,8 @@ var trainingSet = [
     input: [1,1],
     output: [0]
   },
-];
+]
 
-var trainer = new Trainer(myNetwork);
 trainer.train(trainingSet);
 ```
 You can also set different options for the training in an object as a second parameter, like:
@@ -86,7 +87,9 @@ It has the same signature and supports the same options as `train`, but instead 
 This is an example of how to train an XOR using the method `trainAsync`:
 
 ```
+var myNetwork = new Architect.Perceptron(2, 2, 1)
 var trainer = new Trainer(myNetwork)
+
 var trainingSet = [
   {
     input: [0,0],
@@ -104,9 +107,8 @@ var trainingSet = [
     input: [1,1],
     output: [0]
   },
-];
+]
 
-var trainer = new Trainer(myNetwork);
 trainer.trainAsync(trainingSet)
 .then(results => console.log('done!', results))
 ```
