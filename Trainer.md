@@ -49,7 +49,7 @@ trainer.train(trainingSet,{
 
 ####options
 
-- **rate**: learning rate to train the network. It can be a static rate (just a number), dynamic (an array of numbers, which will transition from one to the next one according to the number of iterations) or a callback function (examples: `rate: function(iterations, error) { return iterations < 800 ? .1 : .2 }` or `rate: function(iterations, error) { return error < 1 ? .1 : .2 }`).
+- **rate**: learning rate to train the network. It can be a static rate (just a number), dynamic (an array of numbers, which will transition from one to the next one according to the number of iterations) or a callback function (examples: `rate: function(iterations, error) { return iterations > 800 ? .1 : .2 }` or `rate: function(iterations, error) { return error < 1 ? .1 : .2 }`).
 - **iterations**: maximum number of iterations
 - **error**: minimum error
 - **shuffle**: if true, the training set is shuffled after every iteration, this is useful for training data sequences which order is not meaningful to networks with context memory, like LSTM's.
