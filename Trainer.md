@@ -9,7 +9,7 @@ train
 
 This method allows you to train any training set to a `Network`, the training set must be an `Array` containing object with an **input** and **output** properties, for example, this is how you train an XOR to a network using a trainer:
 
-```
+```javascript
 var myNetwork = new Architect.Perceptron(2, 2, 1)
 var trainer = new Trainer(myNetwork)
 
@@ -36,7 +36,7 @@ trainer.train(trainingSet);
 ```
 You can also set different options for the training in an object as a second parameter, like:
 
-```
+```javascript
 trainer.train(trainingSet,{
 	rate: .1,
 	iterations: 20000,
@@ -57,7 +57,7 @@ trainer.train(trainingSet,{
 - **log**: this commands the trainer to console.log the error and iterations every X number of iterations.
 - **schedule**: you can create custom scheduled tasks that will be executed every X number of iterations. It can be used to create custom logs, or to compute analytics based on the data passed to the task (`data` object includes `error`, `iterations` and the current learning `rate`). If the returned value of the task is `true`, the training will be aborted. This can be used to create special conditions to stop the training (i.e. if the error starts to increase).
 
-```
+```javascript
 schedule: {
 	every: 500, // repeat this task every 500 iterations
 	do: function(data) {
@@ -76,7 +76,7 @@ trainAsync
 
 This method works the same way as train, but it uses a WebWorker so the training doesn't affect the user interface (a really long training using the `train` method might freeze the UI on the browser, but that doesn't happen using `trainAsync`). This method doesn't work in *node.js*, and it might not work on every browser (it has to support `Blob` and `WebWorker`'s).
 
-```
+```javascript
 var trainer = new Trainer(myNetwork);
 trainer.trainAsync(set, options)
 .then(results => console.log('done!', results)
@@ -86,7 +86,7 @@ It has the same signature and supports the same options as `train`, but instead 
 
 This is an example of how to train an XOR using the method `trainAsync`:
 
-```
+```javascript
 var myNetwork = new Architect.Perceptron(2, 2, 1)
 var trainer = new Trainer(myNetwork)
 
@@ -123,7 +123,7 @@ XOR
 
 This method trains an XOR to the network, is useful when you are experimenting with different architectures and you want to test and compare their performances:
 
-```
+```javascript
 var trainer = new Trainer(myNetwork);
 trainer.XOR(); // {error: 0.004999821588193305, iterations: 21333, time: 111}
 ```
@@ -133,7 +133,7 @@ DSR
 
 This method trains the network to complete a [Discrete Sequence Recall](http://synaptic.juancazala.com/#/dsr), which is a task for testing context memory in neural networks.
 
-```
+```javascript
 trainer.DSR({
 	targets: [2,4],
 	distractors: [3,5],
