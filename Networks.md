@@ -164,6 +164,8 @@ var exported = myNetwork.toJSON();
 var imported = Network.fromJSON(exported);
 ```
 
+`imported` will be a new instance of `Network` that is an exact clone of `myNetwork`
+
 worker
 ======
 
