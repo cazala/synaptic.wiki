@@ -97,3 +97,4 @@ There are 4 built-in squashing functions, but you can also create your own:
 - [Neuron.squash.TANH](http://commons.wikimedia.org/wiki/File:TanhFunction.jpg)
 - [Neuron.squash.IDENTITY](http://en.wikipedia.org/wiki/File:Function-x.svg)
 - [Neuron.squash.HLIM](http://commons.wikimedia.org/wiki/File:HardLimitFunction.png)
+- [Neuron.squash.ReLU](http://i.stack.imgur.com/8CGlM.png)
