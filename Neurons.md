@@ -91,7 +91,7 @@ A.squash = Neuron.squash.TANH;
 A.bias = 1;
 ```
 
-There are 4 built-in squashing functions, but you can also create your own:
+There are 5 built-in squashing functions, but you can also create your own:
 
 - [Neuron.squash.LOGISTIC](http://commons.wikimedia.org/wiki/File:SigmoidFunction.png)
 - [Neuron.squash.TANH](http://commons.wikimedia.org/wiki/File:TanhFunction.jpg)
