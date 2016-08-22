@@ -24,7 +24,7 @@ There are two `connectionType`'s:
 - `Layer.connectionType.ONE_TO_ONE`: It connects each neuron from layer A, to one neuron in layer B. Both layers must be the **same size** in order to work.
 - `Layer.connectionType.ALL_TO_ELSE`: Useful only in self-connections. It connects every neuron from a layer to all the other neurons in that same layer, except with itself. If this `connectionType` is used in a connection between different layers, it produces the same result as `ALL_TO_ALL`.
 
-If not specified, the connection type is always `Layer.connectionType.ALL_TO_ALL`.
+**NOTE**:If not specified, the connection type is always `Layer.connectionType.ALL_TO_ALL` when connecting two different layers, and is `Layer.connectionType.ONE_TO_ONE` when connecting a layer to itself (ie `myLayer.project(myLayer)`)
 
 The method **project** returns a `LayerConnection` object, that can be gated by another layer.
 
