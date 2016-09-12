@@ -149,9 +149,9 @@ await trainer.train(train_input, to_categorical(train_output), {
 
 assert.equal(await network.activate(test_input[0]), test_output[0])
 
-//evaluate is roughly same to test_input.map(input => network.activate(input))
+//this is equal to something like test_input.map(network.activate) - just iteration over every entity
 
-console.log(await network.evaluate(test_input))
+console.log(await network.activate_array(test_input))
 
 const weights = network.export_weights()
 network.import_weights(weights)
