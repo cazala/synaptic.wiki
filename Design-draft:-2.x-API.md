@@ -49,8 +49,7 @@ For end-user the following files are provided:
 import {
 Network,
 Layer,
-Neuron,
-Trainer
+Trainer,
 } from 'synaptic';
 
 import {
