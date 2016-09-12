@@ -60,7 +60,7 @@ WorkerAsmJS,
 CUDA,
 OpenCL,
 CPU
-} from 'synaptic/backends';
+} from 'synaptic/optimizers';
 
 import {
 Dense,
@@ -85,6 +85,12 @@ LSTM,
 } from 'synaptic/layers';
 
 import {
+Trainer, //same as in 'synaptic'
+objectives, //same as below, but as an object
+optimizers, //same as below, but as an object
+} from 'synaptic/train'
+
+import {
 mean_squared_error, 
 mean_absolute_error, 
 mean_absolute_percentage_error, 
@@ -97,10 +103,11 @@ sparse_categorical_crossentropy,
 kullback_leibler_divergence,
 
 iterations,
+time,
 
 any,
-all,
-} from 'synaptic/objectives';
+every,
+} from 'synaptic/train/objectives';
 
 import {
 SGD, 
@@ -110,7 +117,7 @@ Adadelta,
 Adam, 
 Adamax, 
 Nadam,
-} from 'synaptic/optimizers'
+} from 'synaptic/train/optimizers'
 
 import {
 to_categorical,
@@ -121,7 +128,7 @@ to_categorical,
 This is an example for mnist training.
 
 ```javascript
-const network = new Network(
+const train_network = new Network(
     new Convolution2D(32, 4, 4),
     new Dropout(.2)
     new Activation.Relu(),
@@ -132,27 +139,45 @@ const network = new Network(
 
 //important: this can be an async operation now!
 
-await network.optimize(new WorkerAsmJS());
+await train_network.optimize(new WorkerAsmJS());
 
-const trainer = new Trainer(network, {
+const train_network = new Trainer(train_network, {
     optimizer: RMSprop    
 })
 
 await trainer.train(train_input, to_categorical(train_output), {
     // any is imported from objectives
-    objectives: any([
-         categorical_crossentropy(.0005),
-         iterations(5000)
+    objectives: objectives.any([
+         objectives.categorical_crossentropy(.0005),
+         objectives.every([
+             objectives.iterations(5000),
+             objectives.time(1000)
+         ])
     ]),
     learning_rate: 1
-})
+});
 
-assert.equal(await network.activate(test_input[0]), test_output[0])
+assert.equal(await train_network.activate(test_input[0]), test_output[0])
 
 //this is equal to something like test_input.map(network.activate) - just iteration over every entity
 
-console.log(await network.activate_array(test_input))
+const weights = await train_network.export_weights()
+const optimizer = await train_network.export_optimizer()
 
-const weights = network.export_weights()
-network.import_weights(weights)
+/* Let's imagine this is separate application already running */
+
+const test_network = new Network(
+    new Convolution2D(32, 4, 4),
+    new Dropout(.2)
+    new Activation.Relu(),
+    new Flatten(),
+    new Dense(10),
+    new Activation.Softmax(),   
+);
+
+await test_network.import_weights(weights);
+
+await test_network.import_optimizer(optimizer);
+
+console.log(await train_network.activate_array(test_input));
 ```
