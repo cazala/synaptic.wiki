@@ -48,7 +48,6 @@ For end-user the following files are provided:
 //base entities to use. Expected to be used as an abstract class for every other construction of that kinds
 import {
 Network,
-Architect,
 Layer,
 Neuron,
 Trainer
