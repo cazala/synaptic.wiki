@@ -39,6 +39,10 @@ Next part is a design draft which can be changed anytime and represents fictiona
 
 For now this is an optimistic design, and is intended to include as many options as possible. 2.0 version will not be intended to include all of them.
 
+### Requests
+
+@jocooler [requested](https://github.com/cazala/synaptic/issues/140#issuecomment-247605457) to keep a human-readable output (in some form) to be transferable to other systems. JSON is perfect.
+
 ## Formal part
 
 ### Global design
