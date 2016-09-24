@@ -1,6 +1,6 @@
 Networks are basically an array of layers. They have an input layer, a number of hidden layers, and an output layer. Networks can project and gate connections, activate and propagate in the same fashion as [Layers](http://github.com/cazala/synaptic#layer) do. Networks can also be optimized, extended, exported to JSON, converted to Workers or standalone Functions, and cloned.
 
-```
+```js
 var inputLayer = new Layer(4);
 var hiddenLayer = new Layer(6);
 var outputLayer = new Layer(2);
@@ -20,7 +20,7 @@ project
 A network can project a connection to another, or gate a connection between two others networks in the same way [Layers](http://github.com/cazala/synaptic#layer) do.
 You have to provide the network that you want to connect to and the `connectionType`:
 
-```
+```js
 myNetwork.project(otherNetwork, Layer.connectionType.ALL_TO_ALL); 
 /* 	
 	All the neurons in myNetwork's output layer now project a connection
@@ -42,7 +42,7 @@ gate
 
 A Network can gate a connection between two other Networks or Layers, or a Layers's self-connection.
 
-```
+```js
 var connection = A.project(B);
 C.gate(connection, Layer.gateType.INPUT_GATE); // now C's output layer gates the connection between A's output layer and B's input layer (input gate)
 ```
@@ -59,7 +59,7 @@ activate
 
 When a network is activated, an input must be provided to activate the input layer, then all the hidden layers are activated in order, and finally the output layer is activated and its activation is returned.
 
-```
+```js
 var inputLayer = new Layer(4);
 var hiddenLayer = new Layer(6);
 var outputLayer = new Layer(2);
@@ -81,7 +81,7 @@ propagate
 
 You can provide a target value and a learning rate to a network and backpropagate the error from the output layer to all the hidden layers in reverse order until reaching the input layer. For example, this is how you train a network how to solve an XOR:
 
-```
+```js
 // create the network
 var inputLayer = new Layer(2);
 var hiddenLayer = new Layer(3);
@@ -130,7 +130,7 @@ optimize
 
 Networks get optimized automatically on the fly after its first activation, if you print in the console the `activate` or `propagate` methods of your Network instance after activating it, it will look something like this:
 
-```
+```js
 function (input){
 F[1] = input[0];
  F[2] = input[1];
@@ -159,7 +159,7 @@ toJSON/fromJSON
 
 Networks can be stored as JSON's and then restored back:
 
-```
+```js
 var exported = myNetwork.toJSON();
 var imported = Network.fromJSON(exported);
 ```
@@ -171,7 +171,7 @@ worker
 
 The network can be converted into a WebWorker. This feature doesn't work in node.js, and it's not supported on every browser (it must support Blob).
 
-```
+```js
 // training set
 var learningRate = .3;
 var trainingSet = [
@@ -276,7 +276,7 @@ standalone
 
 The network can be exported to a single javascript Function. This can be useful when your network is already trained and you just need to use it, since the standalone functions is just one javascript function with an array and operations within, with no dependencies on Synaptic or any other library.
 
-```
+```js
 var inputLayer = new Layer(4);
 var hiddenLayer = new Layer(6);
 var outputLayer = new Layer(2);
@@ -301,7 +301,7 @@ clone
 
 A network can be cloned to a completely new instance, with the same connections and traces.
 
-```
+```js
 var inputLayer = new Layer(4);
 var hiddenLayer = new Layer(6);
 var outputLayer = new Layer(2);
@@ -331,7 +331,7 @@ set
 
 The method `set(layers)` receives an object with layers in the same format as the constructor of `Network` and sets them as the layers of the Network, this is useful when you are extending the `Network` class to create your own architectures. See the [examples](http://github.com/cazala/synaptic#examples) section.
 
-```
+```js
 var inputLayer = new Layer(4);
 var hiddenLayer = new Layer(6);
 var outputLayer = new Layer(2);
