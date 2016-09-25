@@ -144,7 +144,7 @@ const train_network = new Network(
 
 await train_network.optimize(new WorkerAsmJS());
 
-const train_network = new Trainer(train_network, {
+const trainer = new Trainer(train_network, {
     optimizer: RMSprop    
 })
 
