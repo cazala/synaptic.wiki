@@ -51,79 +51,79 @@ For end-user the following files are provided:
 ```javascript
 //base entities to use. Expected to be used as an abstract class for every other construction of that kinds
 import {
-Network,
-Layer,
-Trainer,
+  Network,
+  Layer,
+  Trainer,
 } from 'synaptic';
 
 import {
-WebCL,
-AsmJS,
-WorkerAsmJS,
-CUDA,
-OpenCL,
-CPU
+  WebCL,
+  AsmJS,
+  WorkerAsmJS,
+  CUDA,
+  OpenCL,
+  CPU
 } from 'synaptic/optimizers';
 
 import {
-Dense,
-Activation,
-Dropout,
+  Dense,
+  Activation,
+  Dropout,
 
-Flatten,
-Reshape,
-Permute,
+  Flatten,
+  Reshape,
+  Permute,
 
 
-Convolution1D,
-MaxPooling1D,
-AveragePooling1D,
+  Convolution1D,
+  MaxPooling1D,
+  AveragePooling1D,
 
-Convolution2D,
-MaxPooling2D,
-AveragePooling2D,
+  Convolution2D,
+  MaxPooling2D,
+  AveragePooling2D,
 
-GRU,
-LSTM,
+  GRU,
+  LSTM
 } from 'synaptic/layers';
 
 import {
-Trainer, //same as in 'synaptic'
-objectives, //same as below, but as an object
-optimizers, //same as below, but as an object
+  Trainer, //same as in 'synaptic'
+  objectives, //same as below, but as an object
+  optimizers, //same as below, but as an object
 } from 'synaptic/train'
 
 import {
-mean_squared_error, 
-mean_absolute_error, 
-mean_absolute_percentage_error, 
-mean_squared_logarithmic_error, 
-squared_hinge,
-hinge, 
-binary_crossentropy, 
-categorical_crossentropy, 
-sparse_categorical_crossentropy, 
-kullback_leibler_divergence,
+  mean_squared_error, 
+  mean_absolute_error, 
+  mean_absolute_percentage_error, 
+  mean_squared_logarithmic_error, 
+  squared_hinge,
+  hinge, 
+  binary_crossentropy, 
+  categorical_crossentropy, 
+  sparse_categorical_crossentropy, 
+  kullback_leibler_divergence,
 
-iterations,
-time,
+  iterations,
+  time,
 
-any,
-every,
+  any,
+  every,
 } from 'synaptic/train/objectives';
 
 import {
-SGD, 
-RMSprop, 
-Adagrad, 
-Adadelta, 
-Adam, 
-Adamax, 
-Nadam,
+  SGD, 
+  RMSprop, 
+  Adagrad, 
+  Adadelta, 
+  Adam, 
+  Adamax, 
+  Nadam,
 } from 'synaptic/train/optimizers'
 
 import {
-to_categorical,
+  to_categorical,
 } from 'synaptic/util'
 ```
 
