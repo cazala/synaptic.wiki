@@ -57,12 +57,10 @@ import {
 } from 'synaptic';
 
 import {
-  WebCL,
   AsmJS,
+  TensorFlow,
   WorkerAsmJS,
-  CUDA,
-  OpenCL,
-  CPU
+  WebCL,
 } from 'synaptic/optimizers';
 
 import {
