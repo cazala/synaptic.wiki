@@ -62,7 +62,7 @@ schedule: {
 	every: 500, // repeat this task every 500 iterations
 	do: function(data) {
 		// custom log
-		console.log("error", data.error, "iterations", data.iterations, "rate": data.rate);
+		console.log("error", data.error, "iterations", data.iterations, "rate", data.rate);
 		if (someCondition)
 			return true; // abort/stop training
 	}
