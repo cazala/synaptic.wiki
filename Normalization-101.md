@@ -111,15 +111,15 @@ Now, you feed your training set to the network's trainer:
 ```js
 var trainingSet = [
   {
-    input: [0,0,1,0.12,0,0,0,0,1,1]
+    input: [0,0,1,0.12,0,0,0,0,1,1],
     output: [1]
   },
   {
-    input:  [0,1,0,0.045,0,0,1,1,0,0] 
+    input:  [0,1,0,0.045,0,0,1,1,0,0],
     output: [0]
   },
   {
-    input:  [1,0,0,0.42,1,1,0,0,0,0]
+    input:  [1,0,0,0.42,1,1,0,0,0,0],
     output: [1]
   }
 ]
