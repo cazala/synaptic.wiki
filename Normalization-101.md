@@ -133,4 +133,6 @@ var trainingOptions = {
 myNet.trainer.train(trainingSet, trainingOptions);
 ```
 
+If you receive `NaN` in the result confirm your input/output values and that number of input nodes is no larger then the length of your input array. 
+
 The training options should be tweaked according to each special case, you can read more about the trainer options in the [Trainer Documentation Page](https://github.com/cazala/synaptic/wiki/Trainer)
