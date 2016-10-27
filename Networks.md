@@ -347,3 +347,10 @@ myNetwork.set({
 	output: outputLayer
 });
 ```
+
+clear
+=====
+
+The method `clear()` clears the networks contextual memory, while leaving the network's weights unmodified.
+
+This can be useful in LSTM's when the network needs to be activated with a new sequence of data that should not use context from previous activations.
