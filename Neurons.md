@@ -7,7 +7,7 @@ project
 A neuron can project a connection to another neuron (i.e. connect neuron A with neuron B).
 Here is how it's done:
 
-```
+```javascript
 var A = new Neuron();
 var B = new Neuron();
 A.project(B); // A now projects a connection to B
@@ -24,7 +24,7 @@ gate
 
 A neuron can gate a connection between two neurons, or a neuron's self-connection. This allows you to create [second order neural network](http://en.wikipedia.org/wiki/Recurrent_neural_network#Second_Order_Recurrent_Neural_Network) architectures.
 
-```
+```javascript
 var A = new Neuron();
 var B = new Neuron();
 var connection = A.project(B);
@@ -40,7 +40,7 @@ activate
 When a neuron activates, it computes its state from all its input connections and squashes it using its activation function, and returns the output (activation).
 You can provide the activation as a parameter (useful for neurons in the input layer. it has to be a float between 0 and 1). For example:
 
-```
+```javascript
 var A = new Neuron();
 var B = new Neuron();
 A.project(B);
@@ -58,7 +58,7 @@ To use the **propagate** method you have to provide a learning rate, and a targe
 
 For example, this is how you can train neuron B to activate 0 when neuron A activates 1:
 
-```
+```javascript
 var A = new Neuron();
 var B = new Neuron();
 A.project(B);
@@ -85,7 +85,7 @@ B.activate(); // 0.006540565760853365
 By default, a neuron uses a [Logistic Sigmoid](http://en.wikipedia.org/wiki/Logistic_function) as its squashing/activation function, and a random bias. 
 You can change those properties the following way:
 
-```
+```javascript
 var A = new Neuron();
 A.squash = Neuron.squash.TANH;
 A.bias = 1;
