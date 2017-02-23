@@ -39,7 +39,7 @@ The `Liquid` architecture allows you to create [Liquid State Machines](http://en
 
 To use this architecture you have to set the size of the input layer, the size of the pool, the size of the output layer, the number of random connections in the pool, and the number of random gates among the connections.
 
-```
+```javascript
 var input = 2;
 var pool = 20;
 var output = 1;
@@ -54,7 +54,7 @@ Hopfield
 
 The [Hopfield](http://en.wikipedia.org/wiki/Hopfield_network) architecture serves as content-addressable memory. They are trained to remember patterns and then when feeding new patterns to the network it returns the most similar one from the patterns it was trained to remember.
 
-```
+```javascript
 var hopfield = new Architect.Hopfield(10) // create a network for 10-bit patterns
 
 // teach the network two different patterns
