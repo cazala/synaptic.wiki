@@ -19,7 +19,9 @@ A.project(B, Layer.connectionType.ALL_TO_ALL); // All the neurons in layer A now
 
 Layers can also self-connect:
 
-`A.project(A, Layer.connectionType.ONE_TO_ONE);`
+```javascript
+A.project(A, Layer.connectionType.ONE_TO_ONE);
+```
 
 There are two `connectionType`'s:
 - `Layer.connectionType.ALL_TO_ALL`: It connects every neuron from layer A, to every neuron in layer B. 
