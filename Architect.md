@@ -9,12 +9,15 @@ This architecture allows you to create multilayer perceptrons, also known as fee
 
 You have to provide a minimum of 3 layers (input, hidden and output), but you can use as many hidden layers as you wish. This is a `Perceptron` with 2 neurons in the input layer, 3 neurons in the hidden layer, and 1 neuron in the output layer:
 
-`var myPerceptron = new Architect.Perceptron(2,3,1);`
+```javascript
+var myPerceptron = new Architect.Perceptron(2,3,1);
+```
 
 And this is a deep multilayer perceptron with 2 neurons in the input layer, 4 hidden layers with 10 neurons each, and 1 neuron in the output layer
 
-`var myPerceptron = new Architect.Perceptron(2, 10, 10, 10, 10, 1);`
-
+```javascript
+var myPerceptron = new Architect.Perceptron(2, 10, 10, 10, 10, 1);
+```
 LSTM
 ====
 
@@ -24,11 +27,15 @@ The [long short-term memory](http://en.wikipedia.org/wiki/Long_short_term_memory
 
 To use this architecture you have to set at least one input layer, one memory block assembly (consisting of four layers: input gate, memory cell, forget gate and output gate), and an output layer.
 
-`var myLSTM = new Architect.LSTM(2,6,1);` 
+```javascript
+var myLSTM = new Architect.LSTM(2,6,1);
+```
 
 Also you can set many layers of memory blocks:
 
-`var myLSTM = new Architect.LSTM(2,4,4,4,1);` 
+```javascript
+var myLSTM = new Architect.LSTM(2,4,4,4,1);
+```
 
 That LSTM network has 3 memory block assemblies, with 4 memory cells each, and their own input gates, memory cells, forget gates and output gates.
 
