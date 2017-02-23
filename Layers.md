@@ -2,14 +2,16 @@ Normally you won't work with single neurons, but use Layers instead. A layer is 
 
 To create a layer you just have to specify its size (the number of neurons in that layer).
 
-`var myLayer = new Layer(5);`
+```javascript 
+var myLayer = new Layer(5);
+```
 
 project
 =======
 
 A layer can project a connection to another layer. You have to provide the layer that you want to connect to and the `connectionType`:
 
-```
+```javascript
 var A = new Layer(5);
 var B = new Layer(3);
 A.project(B, Layer.connectionType.ALL_TO_ALL); // All the neurons in layer A now project a connection to all the neurons in layer B
@@ -33,7 +35,7 @@ gate
 
 A layer can gate a connection between two other layers, or a layers's self-connection.
 
-```
+```javascript
 var A = new Layer(5);
 var B = new Layer(3);
 var connection = A.project(B);
@@ -52,7 +54,7 @@ activate
 
 When a layer activates, it just activates all the neurons in that layer in order, and returns an array with the outputs. It accepts an array of activations as parameter (for input layers):
 
-```
+```javascript
 var A = new Layer(5);
 var B = new Layer(3);
 A.project(B);
@@ -69,7 +71,7 @@ To use the **propagate** method you have to provide a learning rate, and a targe
 
 For example, if I want to train layer B to output [0,0] when layer A activates [1,0,1,0,1]:
 
-```
+```javascript
 var A = new Layer(5);
 var B = new Layer(2);
 A.project(B);
@@ -95,7 +97,7 @@ B.activate(); // [0.004606949693864496, 0.004606763721459169]
 
 You can set the squashing function and bias of all the neurons in a layer by using the method **set**:
 
-```
+```javascript
 myLayer.set({
 	squash: Neuron.squash.TANH,
 	bias: 0
