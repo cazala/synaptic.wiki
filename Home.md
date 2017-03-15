@@ -7,7 +7,7 @@ Welcome to Synaptic's wiki! There is tons of material on how to create (and unde
 * If you have no prior knowlegde about neural networks, [start here](https://github.com/cazala/synaptic/wiki/Neural-Networks-101)
 * If you want to know how you feed custom data to a neural network, check out [this](https://github.com/cazala/synaptic/wiki/Normalization-101)
 * If you want to get started on neural networks in JS in general, read [this artickle](http://blog.webkid.io/neural-networks-in-javascript/) 
-* If you want to apply genetic algorithms on neural networks, check out [this library](https://github.com/wagenaartje/gynaptic)
+* If you want to apply **genetic algorithms** on neural networks, check out [this library](https://github.com/wagenaartje/gynaptic)
 
 #### Demos
 
