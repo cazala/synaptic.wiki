@@ -23,7 +23,7 @@ After computing its state, the neuron passes it through its activation function,
 
 ![](http://latex.codecogs.com/gif.latex?y_j%20%3D%20f_j%28S_j%29)
 
-######activation function
+### Activation function
 
 The activation function is usually a sigmoid function, either a [Logistic](http://en.wikipedia.org/wiki/Logistic_function) or an [Hyperbolic Tangent](http://mathworld.wolfram.com/HyperbolicTangent.html).
 
