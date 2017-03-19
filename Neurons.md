@@ -80,7 +80,7 @@ A.activate(1);
 B.activate(); // 0.006540565760853365
 ```
 
-####squashing function and bias
+#### Squashing function and bias
 
 By default, a neuron uses a [Logistic Sigmoid](http://en.wikipedia.org/wiki/Logistic_function) as its squashing/activation function, and a random bias. 
 You can change those properties the following way:
@@ -98,3 +98,5 @@ There are 5 built-in squashing functions, but you can also create your own:
 - [Neuron.squash.IDENTITY](http://en.wikipedia.org/wiki/File:Function-x.svg)
 - [Neuron.squash.HLIM](http://commons.wikimedia.org/wiki/File:HardLimitFunction.png)
 - [Neuron.squash.ReLU](http://i.stack.imgur.com/8CGlM.png)
+
+See more squashing functions [here](https://github.com/wagenaartje/gynaptic/wiki/Squashing)
