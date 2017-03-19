@@ -95,7 +95,7 @@ A.activate([1,0,1,0,1]);
 B.activate(); // [0.004606949693864496, 0.004606763721459169]
 ```
 
-####squashing function and bias
+#### Squashing function and bias
 
 You can set the squashing function and bias of all the neurons in a layer by using the method **set**:
 
