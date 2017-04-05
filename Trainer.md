@@ -7,7 +7,7 @@ The trainer also contains built-in tasks to test the performance of your network
 train
 =====
 
-This method allows you to train any training set to a `Network`, the training set must be an `Array` containing object with an **input** and **output** properties, for example, this is how you train an XOR to a network using a trainer:
+This method allows you to train any training set to a `Network`, the training set must be an `Array` containing object with an `input` and an `output` property, for example, this is how you train an XOR to a network using a trainer:
 
 ```javascript
 var myNetwork = new Architect.Perceptron(2, 2, 1)
