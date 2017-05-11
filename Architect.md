@@ -1,4 +1,4 @@
-The Architect contains built-in architectures, ready to use.
+The Architect contains built-in architectures, ready to use. Want to see some more network types? [Click here to visit Neataptic!](https://github.com/wagenaartje/neataptic/wiki/Architect)
 
 Perceptron
 ==========
@@ -76,5 +76,3 @@ hopfield.feed([1,1,1,1,1,0,0,1,0,0]) // [1, 1, 1, 1, 1, 0, 0, 0, 0, 0]
 ```
 
 You can create your own architectures by extending the `Network` class. You can check the [Examples](http://github.com/cazala/synaptic#examples) section for more information about this.
-
-Want to see some more network types? [Click here to visit Neataptic](https://github.com/wagenaartje/neataptic/wiki/Architect)
