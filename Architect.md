@@ -39,6 +39,8 @@ var myLSTM = new Architect.LSTM(2,4,4,4,1);
 
 That LSTM network has 3 memory block assemblies, with 4 memory cells each, and their own input gates, memory cells, forget gates and output gates.
 
+Please note that while training an LSTM, there is currently no option which tells the network that every training iteration it starts from the beginning of a sequence again. You might want to head to [Neataptic](https://github.com/wagenaartje/neataptic) for extra options.
+
 Liquid
 ======
 
