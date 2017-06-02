@@ -99,4 +99,4 @@ There are 5 built-in squashing functions, but you can also create your own:
 - [Neuron.squash.HLIM](http://commons.wikimedia.org/wiki/File:HardLimitFunction.png)
 - [Neuron.squash.ReLU](http://i.stack.imgur.com/8CGlM.png)
 
-See more squashing functions [here](https://github.com/wagenaartje/neataptic/wiki/Activation).
+See more squashing functions [here](https://wagenaartje.github.io/neataptic/docs/methods/activation/).
