@@ -1,5 +1,3 @@
-The Architect contains built-in architectures, ready to use. Want to see some more network types? [Click here to visit Neataptic!](https://github.com/wagenaartje/neataptic/)
-
 Perceptron
 ==========
 
