@@ -1,8 +1,6 @@
 ## Introduction
 
-### While Synaptic 2.0 is being developed, you might want to use [Neataptic](https://github.com/wagenaartje/neataptic) in the meanwhile. It offers extra functions, network types, neuro-evolution as well as overall code improvement.
-
-<hr>
+### While Synaptic 2.0 is being developed, you might want to use [Neataptic](https://github.com/wagenaartje/neataptic) in the meanwhile. It offers extra functions, network types, genetic algorithms as well as overall code improvement.
 
 Welcome to Synaptic's wiki! There is tons of material on how to create (and understand!) neural networks. The library includes a few pre-built network architectures like Perceptrons and Hopfields. Those are discussed at the [architecture](https://github.com/cazala/synaptic/wiki/Architect) page. If you want to roll on your own, take a look at the basics of creating and modifying a network at the [network](https://github.com/cazala/synaptic/wiki/Networks) page. If you want to go even deeper, check out the [layer](https://github.com/cazala/synaptic/wiki/Layers) and [neuron](https://github.com/cazala/synaptic/wiki/Neurons) pages. And last but not least, setting up a training scheme for your network is explained on the [trainer](https://github.com/cazala/synaptic/wiki/Trainer) page.
 
