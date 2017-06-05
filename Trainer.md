@@ -4,8 +4,6 @@ The `Trainer` makes it easier to train any set to any network, no matter its arc
 
 The trainer also contains built-in tasks to test the performance of your network.
 
-If you want more options, check out [Neataptic](https://github.com/wagenaartje/neataptic). It has options like `momentum` and `clear` for example, which can show a more than 5x improvement on training iterations.
-
 train
 =====
 
