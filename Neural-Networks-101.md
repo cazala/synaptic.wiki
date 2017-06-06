@@ -17,7 +17,7 @@ As you can see they have several inputs, for each input there's a weight (the we
 
 ![](http://latex.codecogs.com/gif.latex?s_j%20%3D%20%5Csum_%7Bi%7D%20w_%7Bij%7D.y_%7Bi%7D)
 
-*where y_i is all the inputs (bias included)*
+*where y<sub>i</sub> is all the inputs (bias included)*
 
 After computing its state, the neuron passes it through its activation function, which normalizes the result (normally between 0-1).
 
