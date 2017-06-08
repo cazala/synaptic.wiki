@@ -4,6 +4,10 @@ The `Trainer` makes it easier to train any set to any network, no matter its arc
 
 The trainer also contains built-in tasks to test the performance of your network.
 
+**Please note that Synaptic's training methods are fairly outdated.**
+
+I will update the training as soon as possible in Synaptic, but for now, take a look at [Neataptic](https://github.com/wagenaartje/neataptic). It's over 10x faster than Synaptic in training ([see for yourself](https://jsfiddle.net/tuet004f/)). The main difference is that synaptic does not have momentum and a very static weight initialization - the weights for extremely large networks and extremely small networks are intialized the same. These shall be added soon to Synaptic.
+
 train
 =====
 
