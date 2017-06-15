@@ -22,7 +22,7 @@ The method **project** returns a `Connection` object, that can be gated by anoth
 gate
 ====
 
-A neuron can gate a connection between two neurons, or a neuron's self-connection. This allows you to create [second order neural network](http://en.wikipedia.org/wiki/Recurrent_neural_network#Second_Order_Recurrent_Neural_Network) architectures.
+A neuron can gate a connection between two neurons, or a neuron's self-connection. This allows you to create [second order neural network](https://en.wikipedia.org/wiki/Recurrent_neural_network#Second_order_RNN) architectures.
 
 ```javascript
 var A = new Neuron();
