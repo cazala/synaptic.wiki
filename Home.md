@@ -18,6 +18,7 @@ Welcome to Synaptic's wiki! There is tons of material on how to create (and unde
 - [Paint an Image](http://synaptic.juancazala.com/#/paint-an-image)
 - [Self Organizing Map](http://synaptic.juancazala.com/#/self-organizing-map)
 - [Read from Wikipedia](http://synaptic.juancazala.com/#/wikipedia)
+- [How to Create a Simple Neural Network (Video)](https://scrimba.com/casts/cast-1980)
 
 #### Talks
 
