@@ -47,7 +47,7 @@ trainer.train(trainingSet,{
 });
 ```
 
-####options
+#### Options
 
 - **rate**: learning rate to train the network. It can be a static rate (just a number), dynamic (an array of numbers, which will transition from one to the next one according to the number of iterations) or a callback function: `(iterations, error) => rate`.
 - **iterations**: maximum number of iterations
