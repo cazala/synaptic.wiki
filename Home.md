@@ -12,7 +12,7 @@ Welcome to Synaptic's wiki! There is tons of material on how to create (and unde
 
 ### Demos
 
-- [Solve an XOR](http://synaptic.juancazala.com/#/xor)
+- [Solve an XOR](http://caza.la/synaptic/#/xor)
 - [Discrete Sequence Recall Task](http://synaptic.juancazala.com/#/dsr)
 - [Learn Image Filters](http://synaptic.juancazala.com/#/image-filters)
 - [Paint an Image](http://synaptic.juancazala.com/#/paint-an-image)
