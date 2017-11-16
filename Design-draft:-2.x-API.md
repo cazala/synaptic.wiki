@@ -19,7 +19,7 @@ Here we can see that top high-level NN solutions are:
 
 And lot of other C++, Python and Java frameworks. The ones that should be mentioned (ignoring the fact that they are not in top5, but keeping in mind that they are actually used a lot) are Lasagne, FANN
 
-We have Brain.js which is unmaintained in this list and Convnet.js by famous data scientist Karpatny - and we can possibly expect some help from him during this work.
+We have Brain.js which is unmaintained in this list and Convnet.js by famous data scientist Karpathy - and we can possibly expect some help from him during this work.
 
 If we will look at all of this solutions we will see following features:
 
