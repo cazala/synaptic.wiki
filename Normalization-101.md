@@ -57,7 +57,7 @@ Then your inputs would look like this:
 ['bed', 'romance'] => 1,1,0,0,0,0
 ```
 
-And finaly, 'enjoyable' is the easiest one since it is a boolean, it can be written as:
+And finally, 'enjoyable' is the easiest one since it is a boolean, it can be written as:
 
 ```
 true => 1
@@ -69,7 +69,7 @@ Putting all this together your training set would be like:
 ```
 ("workout",  120, ['gym', 'weights']) => 0,0,1 + 0.12, +  0,0,0,0,1,1 => [0,0,1,0.12,0,0,0,0,1,1]
 ("lunch",  45, ['salad', 'wine']) => 0,1,0 + 0.045, +  0,0,1,1,0,0 => [0,1,0,0.045,0,0,1,1,0,0] 
-("sleep",  420, ['bed', 'romance']) => 1,0,0 + 0,42 + 1,1,0,0,0,0 => [1,0,0,0.42,1,1,0,0,0,0]
+("sleep",  420, ['bed', 'romance']) => 1,0,0 + 0.42 + 1,1,0,0,0,0 => [1,0,0,0.42,1,1,0,0,0,0]
 ```
 
 And your outputs:
