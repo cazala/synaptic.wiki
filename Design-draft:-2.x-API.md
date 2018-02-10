@@ -169,7 +169,7 @@ const optimizer = await train_network.export_optimizer()
 
 const test_network = new Network(
     new Convolution2D(32, 4, 4),
-    new Dropout(.2)
+    new Dropout(.2),
     new Activation.Relu(),
     new Flatten(),
     new Dense(10),
