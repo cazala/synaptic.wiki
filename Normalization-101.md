@@ -1,4 +1,4 @@
-**New**: we recommend using [neural-data-normalizer](https://github.com/adadgio/neural-data-normalizer) to make you life easier
+**New**: we recommend using [neural-data-normalizer](https://github.com/adadgio/neural-data-normalizer) to make your life easier
 
 So I'm creating this post after [this issue](https://github.com/cazala/synaptic/issues/72), where a user asked about how to feed data to a neural network, and it seemed to be useful for other folks as well as a nice example of data normalization.
 
