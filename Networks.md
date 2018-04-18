@@ -48,11 +48,11 @@ C.gate(connection, Layer.gateType.INPUT_GATE); // now C's output layer gates the
 ```
 
 There are three `gateType`'s:
-- Layer.gateType.INPUT_GATE: If network C is gating connections between network A and B, all the neurons from C's output layer gate all the input connections to B's input layer.
+- `Layer.gateType.INPUT_GATE`: If network C is gating connections between network A and B, all the neurons from C's output layer gate all the input connections to B's input layer.
 
-- Layer.gateType.OUTPUT_GATE: If network C is gating connections between network A and B, all the neurons from C's output layer gate all the output connections from A's output layer.
+- `Layer.gateType.OUTPUT_GATE`: If network C is gating connections between network A and B, all the neurons from C's output layer gate all the output connections from A's output layer.
 
-- Layer.gateType.ONE_TO_ONE: If network C is gating connections between network A and B, each neuron from C's output layer gates one connection from A's output layer to B's input layer. To use this kind of gateType, A's output layer, B's input layer and C's output layer must be the same size.
+- `Layer.gateType.ONE_TO_ONE`: If network C is gating connections between network A and B, each neuron from C's output layer gates one connection from A's output layer to B's input layer. To use this kind of gateType, A's output layer, B's input layer and C's output layer must be the same size.
 
 activate
 ========
