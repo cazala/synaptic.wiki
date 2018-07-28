@@ -47,7 +47,7 @@ var connection = A.project(B);
 C.gate(connection, Layer.gateType.INPUT_GATE); // now C's output layer gates the connection between A's output layer and B's input layer (input gate)
 ```
 
-There are three `gateType`'s:
+There are three `gateType`s:
 - `Layer.gateType.INPUT_GATE`: If network C is gating connections between network A and B, all the neurons from C's output layer gate all the input connections to B's input layer.
 
 - `Layer.gateType.OUTPUT_GATE`: If network C is gating connections between network A and B, all the neurons from C's output layer gate all the output connections from A's output layer.
