@@ -38,7 +38,7 @@ activate
 ========
 
 When a neuron activates, it computes its state from all its input connections and squashes it using its activation function, and returns the output (activation).
-You can provide the activation as a parameter (useful for neurons in the input layer. it has to be a float between 0 and 1). For example:
+You can provide the activation as a parameter (useful for neurons in the input layer. It has to be a float between 0 and 1). For example:
 
 ```javascript
 var A = new Neuron();
