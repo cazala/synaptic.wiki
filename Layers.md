@@ -23,7 +23,7 @@ Layers can also self-connect:
 A.project(A, Layer.connectionType.ONE_TO_ONE);
 ```
 
-There are two `connectionType`'s:
+There are two `connectionType`s:
 - `Layer.connectionType.ALL_TO_ALL`: It connects every neuron from layer A, to every neuron in layer B. 
 - `Layer.connectionType.ONE_TO_ONE`: It connects each neuron from layer A, to one neuron in layer B. Both layers must be the **same size** in order to work.
 - `Layer.connectionType.ALL_TO_ELSE`: Useful only in self-connections. It connects every neuron from a layer to all the other neurons in that same layer, except with itself. If this `connectionType` is used in a connection between different layers, it produces the same result as `ALL_TO_ALL`.
