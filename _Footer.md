@@ -1,1 +1,0 @@
-Kasnak yuvarlanıp elek olmuş eski orospular melek olmuş
